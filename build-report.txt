@@ -1,5 +1,5 @@
-channels=1037
-verified_channels=982
+channels=1035
+verified_channels=1014
 unverified_18plus=84
 adult_vod_or_nonlive_excluded=1158
 vod_or_nonlive_excluded=1480
@@ -8,11 +8,11 @@ vod_or_nonlive_excluded=1480
 Документальные=8
 Культура=5
 Музыка=22
-Новости=67
-Общие=752
+Новости=65
+Общие=751
 Развлекательные=19
 Религиозные=13
-Спорт=8
+Спорт=9
 Фильмы=49
 source_errors=
 none
