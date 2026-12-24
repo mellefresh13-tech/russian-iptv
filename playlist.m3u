@@ -1188,6 +1188,8 @@ https://cityeden.catcast.tv/content/45269/index.m3u8
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=7y3_hJj-ctMQlqutKwZgDA&e=2097192833
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-01.png",Кинозалы 1
 https://rpn3.bozztv.com/dvrfl07/ushba82/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-10.png",Кинозалы 10
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-11.png",Кинозалы 11
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-12.png",Кинозалы 12
@@ -1434,6 +1436,8 @@ https://www.omsk-kprf.ru/hls/stream.m3u8
 https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_OBLAST45/variant.m3u8
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-ogrableniya.png",Ограбления
 https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-omsk-tv.png",Омск ТВ
+https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/omsk-tv-omsk.png",Омск ТВ | Омск
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
 #EXTINF:-1 tvg-id="ONT.by" group-title="Общие" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg.png",ОНТ Ⓢ
@@ -1480,8 +1484,6 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy/playlist.m3u8
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/pervyy-oblastnoy-orlovskaya-oblast.png",Первый областной | Орловская область
 https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
-#EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/pervyy-pskovskiy-pskovskaya-oblast.png",Первый Псковский | Псковская область
-https://live-3.otcnet.ru/pskov/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/pervyy-respublikanskiy-dnr.png",Первый Республиканский | ДНР
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:-1 tvg-id="" group-title="Общие" tvg-logo="https://ngrch.github.io/iptv/logos/pervyy-rostovskiy-rostov-na-donu.png",Первый Ростовский | Ростов-на-Дону
