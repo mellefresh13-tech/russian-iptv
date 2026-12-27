@@ -1,20 +1,26 @@
-channels=974
-verified_channels=966
-unverified_18plus=68
-adult_vod_or_nonlive_excluded=1157
-vod_or_nonlive_excluded=1480
-18+=68
+channels=446
+verified_channels=440
+unverified_18plus=54
+adult_vod_or_nonlive_excluded=619
+vod_or_nonlive_excluded=836
+18+=54
 Детские=12
 Документальные=7
 Культура=5
 Музыка=19
-Новости=60
-Общие=717
-Развлекательные=17
+Новости=66
+Общие=195
+Развлекательные=19
 Религиозные=14
 Спорт=11
 Фильмы=44
 source_errors=
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8: HTTP Error 503: Backend.max_conn reached
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_belarus.m3u8: HTTP Error 503: Backend.max_conn reached
+https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/languages/rus.m3u: HTTP Error 503: Backend.max_conn reached
+https://raw.githubusercontent.com/ngrch/iptv/master/ru.m3u: HTTP Error 503: Backend.max_conn reached
+https://raw.githubusercontent.com/yxcqr/viptv-work-iptv/main/Adult.m3u: HTTP Error 503: Backend.max_conn reached
+https://raw.githubusercontent.com/syukriadi/iptv/master/xxx.txt: HTTP Error 503: Backend.max_conn reached
 https://gist.githubusercontent.com/639936/ee108ef4fc3eadcc23c41408fa0d107e/raw/: HTTP Error 404: Not Found
 source_catalogs=19
 
