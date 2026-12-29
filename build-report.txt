@@ -1,21 +1,20 @@
-channels=1004
-verified_channels=998
-unverified_18plus=54
-adult_vod_or_nonlive_excluded=619
-vod_or_nonlive_excluded=943
-18+=54
+channels=995
+verified_channels=987
+unverified_18plus=68
+adult_vod_or_nonlive_excluded=1157
+vod_or_nonlive_excluded=1484
+18+=68
 Детские=11
-Документальные=6
-Культура=5
-Музыка=18
-Новости=65
-Общие=758
-Развлекательные=19
+Документальные=5
+Культура=6
+Музыка=19
+Новости=58
+Общие=740
+Развлекательные=20
 Религиозные=14
 Спорт=11
 Фильмы=43
 source_errors=
-https://raw.githubusercontent.com/syukriadi/iptv/master/xxx.txt: HTTP Error 503: Backend.max_conn reached
 https://gist.githubusercontent.com/639936/ee108ef4fc3eadcc23c41408fa0d107e/raw/: HTTP Error 404: Not Found
 source_catalogs=19
 
