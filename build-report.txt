@@ -1,19 +1,19 @@
-channels=988
-verified_channels=980
+channels=913
+verified_channels=905
 unverified_18plus=68
 adult_vod_or_nonlive_excluded=1157
 vod_or_nonlive_excluded=1482
 18+=68
-Детские=10
+Детские=8
 Документальные=6
-Культура=6
-Музыка=19
-Новости=58
-Общие=735
+Культура=5
+Музыка=17
+Новости=62
+Общие=682
 Развлекательные=20
 Религиозные=13
 Спорт=11
-Фильмы=42
+Фильмы=21
 source_errors=
 https://gist.githubusercontent.com/639936/ee108ef4fc3eadcc23c41408fa0d107e/raw/: HTTP Error 404: Not Found
 source_catalogs=19
